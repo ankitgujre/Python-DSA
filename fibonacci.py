@@ -13,4 +13,4 @@ for i in range(n):
     a = new
     
     
-print(sys.getsizeof(a))
+# print(sys.getsizeof(a))
